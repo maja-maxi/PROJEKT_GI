@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  padding: 12px;
+
+  display: flex;
+  gap: 12px;
+
+  font-family: sans-serif;
+}
+
+#ui {
+  width: 300px;
+  padding: 12px;
+
+  background: #f0f0f0;
+  border-radius: 6px;
+  overflow: auto;
+}
+
+h3,h4 {
+  margin: 12px 0 6px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+select {
+  width: 100%;
+  padding: 4px;
+}
+
+input[type="range"] {
+  width: 100%;
+}
+
+input[type="color"] {
+  width: 60px;
+}
+
+input[type="number"] {
+  width: 70px;
+}
+
+button {
+  width: 100%;
+  padding: 6px;
+  margin-top: 6px;
+}
+
+#gl-canvas {
+  display: block;
+  border: 1px solid #333;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.list {
+  height: 100px;
+}
+

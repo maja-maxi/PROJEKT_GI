@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <title>3D Editor</title>
+  <link rel="stylesheet" href="style.css">
+
+    <script src="gl-matrix-min.js"></script>
+    <script src="webgl-utils.js"></script>
+    <script src="main.js"></script>
+
+</head>
+
+<body>
+  <canvas id="gl-canvas" width="800" height="800"></canvas>
+
+  <div id="panel">
+    <h3>Objects</h3>
+
+    <label>Add:
+      <select id="type">
+        <option>Cube</option>
+        <option>Sphere</option>
+        <option>Cone</option>
+        <option>Cylinder</option>
+      </select>
+    </label>
+
+    <div class="row">
+      <button id="add">Add</button>
+      <button id="remove">Remove</button>
+    </div>
+
+    <label>List:
+      <select id="list" size="5" class="list"></select>
+    </label>
+
+    <h4>Transform</h4>
+    <label>Pos X: <input id="posX" type="range" min="-5" max="5" step="0.1" value="0"></label>
+    <label>Pos Y: <input id="posY" type="range" min="-5" max="5" step="0.1" value="0"></label>
+    <label>Pos Z: <input id="posZ" type="range" min="-10" max="10" step="0.1" value="0"></label>
+
+    <label>Rot X:
+      <div class="row">
+        <input id="rotX" type="range" min="0" max="360" step="1" value="0">
+        <span id="rotXVal">0°</span>
+      </div>
+    </label>
+
+    <label>Rot Y:
+      <div class="row">
+        <input id="rotY" type="range" min="0" max="360" step="1" value="0">
+        <span id="rotYVal">0°</span>
+      </div>
+    </label>
+
+    <label>Rot Z:
+      <div class="row">
+        <input id="rotZ" type="range" min="0" max="360" step="1" value="0">
+        <span id="rotZVal">0°</span>
+      </div>
+    </label>
+
+    <label>Scale: <input id="scale" type="range" min="0.1" max="4" step="0.1" value="1"></label>
+
+      <h4>Color</h4>
+       <input id="color" type="color" value="#8888ff">
+    
+    <label>
+      <input id="wire" type="checkbox">
+        Wireframe
+      </label>
+
+  </div>
+</body>
+</html>
